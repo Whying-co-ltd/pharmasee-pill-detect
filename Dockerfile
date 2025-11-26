@@ -17,4 +17,4 @@ COPY . .
 # EXPOSE 80
 
 # Run the Streamlit application
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "5000"]
+CMD ["sh", "-c", "uvicorn main:app --host=0.0.0.0 --port=${PORT:-8000}"]
