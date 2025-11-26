@@ -1,8 +1,8 @@
 from fastapi import FastAPI, Request
 from starlette.responses import Response
-from ultralytics import YOLO
-from PIL import Image
-from io import BytesIO
+# from ultralytics import YOLO
+# from PIL import Image
+# from io import BytesIO
 
 app = FastAPI()
 
