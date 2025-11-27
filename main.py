@@ -1,8 +1,8 @@
 from fastapi import FastAPI, Request
 from starlette.responses import Response
-# from ultralytics import YOLO
-# from PIL import Image
-# from io import BytesIO
+from ultralytics import YOLO
+from PIL import Image
+from io import BytesIO
 
 app = FastAPI()
 
@@ -10,7 +10,6 @@ app = FastAPI()
 async def hello(request: Request):
     return Response(content="Hello world", media_type="text/plain")
 
-"""
 @app.post("/analysis")
 async def analysis(request: Request):
     image_bytes = await request.body()
@@ -46,4 +45,3 @@ async def analysis(request: Request):
     
 
     # return Response(content="Image uploaded successfully", media_type="text/plain")
-"""

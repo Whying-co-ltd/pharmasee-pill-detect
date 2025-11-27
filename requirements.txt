@@ -1,9 +1,9 @@
-# numpy==2.2.0
-# opencv-python==4.12.0.88
-# opencv-python-headless==4.8.1.78
-# ultralytics==8.3.228
-# ultralytics-thop==2.0.18
-# pillow==12.0.0
+numpy==2.2.0
+opencv-python==4.12.0.88
+opencv-python-headless==4.8.1.78
+ultralytics==8.3.228
+ultralytics-thop==2.0.18
+pillow==12.0.0
 fastapi
 uvicorn
 gunicorn
